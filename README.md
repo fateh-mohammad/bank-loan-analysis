@@ -8,9 +8,9 @@
 
 This project explores a consumer lending portfolio to evaluate loan application trends, funded amounts, repayment performance, borrower characteristics and portfolio quality.
 
-The objective is to transform raw loan data into meaningful business insights that can support lending performance monitoring and risk assessment.
+The objective is to transform raw loan data into meaningful business insights that support lending performance monitoring and risk assessment.
 
-An interactive Power BI dashboard was developed to present key financial and operational metrics.
+An interactive two-page Power BI dashboard was developed using Excel as the source dataset, with data preparation, modelling and analytical calculations performed within the Power BI environment.
 
 ## 🎯 Business Objectives
 
@@ -23,45 +23,58 @@ An interactive Power BI dashboard was developed to present key financial and ope
 
 ## 🛠️ Tools & Technologies
 
-- Microsoft SQL Server
-- SQL
 - Microsoft Power BI
 - DAX
 - Power Query
+- Microsoft Excel
+
+## 📊 Key Performance Indicators
+
+| KPI | Value |
+|---|---:|
+| Total Loan Applications | 38,576 |
+| Total Funded Amount | $435.8M |
+| Total Amount Received | $473.1M |
+| Average Interest Rate | 12.05% |
+| Average Debt-to-Income Ratio | 13.33% |
 
 ## 📊 Dashboard Overview
 
-The Power BI report contains two pages:
+The Power BI report contains two interactive pages:
 
-### 1. Summary
+### 1. Summary Dashboard
 
-Provides a high-level view of the lending portfolio, including:
+Provides a high-level view of lending performance, including:
 
 - Total loan applications
-- Funded amount
-- Amount received
+- Total funded amount
+- Total amount received
 - Average interest rate
 - Average debt-to-income ratio
 - Good loan and bad loan performance
+- Loan status comparison
 
-### 2. Overview
+![Summary Dashboard](04_Dashboard_Previews/Summary.png)
+
+### 2. Overview Dashboard
 
 Explores portfolio distribution across:
 
-- Loan grades
+- Monthly loan application trends
+- Geographic distribution by state
 - Loan purposes
-- Loan terms
 - Home ownership categories
-- Geographic distribution
-- Good and bad loan classifications
+- Loan term distribution
+
+![Overview Dashboard](04_Dashboard_Previews/Overview.png)
 
 ## 🔍 Analysis Areas
 
-| Area | Business Focus |
+| Analysis Area | Business Focus |
 |---|---|
 | Loan Applications | Lending activity and application trends |
 | Funded Amount | Capital deployed through loans |
-| Amount Received | Repayment performance |
+| Amount Received | Repayment collections |
 | Interest Rate | Cost of lending |
 | Debt-to-Income Ratio | Borrower financial obligations |
 | Loan Grade | Credit risk classification |
@@ -72,16 +85,27 @@ Explores portfolio distribution across:
 
 The analysis provides visibility into lending activity, portfolio composition and repayment performance.
 
-It helps stakeholders understand how loan characteristics, borrower profiles and credit grades relate to overall portfolio quality.
+It enables stakeholders to:
+
+- Monitor lending performance through key financial indicators.
+- Understand portfolio composition and loan distribution.
+- Examine repayment collections against funded amounts.
+- Evaluate the distribution of good and bad loans.
+- Explore patterns across borrower and loan characteristics.
 
 ## 📁 Repository Structure
 
-- `01_Project_Documentation/` – Project documentation
-- `02_Dataset/` – Dataset and data reference
-- `03_SQL_Scripts/` – SQL queries and analysis
-- `04_Power_BI/` – Power BI report
-- `05_Dashboard_Previews/` – Dashboard screenshots
-- `06_Business_Insights/` – Findings and recommendations
+```text
+bank-loan-analysis/
+│
+├── 01_Project_Documentation/
+├── 02_Dataset/
+├── 03_Power_BI/
+├── 04_Dashboard_Previews/
+├── 05_Business_Insights/
+│
+└── README.md
+```
 
 ## ⚠️ Project Scope
 
@@ -89,5 +113,5 @@ This analysis focuses on the fields available in the source dataset. Metrics req
 
 ---
 
-*Developed by Fateh Mohammad*
+*Developed by Fateh Mohammad*  
 *Business Intelligence & Data Analytics Portfolio*
